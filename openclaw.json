@@ -1,0 +1,57 @@
+{
+  "name": "affiliate-video-agent",
+  "version": "1.0.0",
+  "description": "OpenClaw agent untuk generate video affiliate dari deskripsi dan gambar produk",
+  "model": {
+    "primary": "gemini-2.5-flash",
+    "vision": "gemini-2.5-flash",
+    "fallback": "claude-sonnet-4-20250514"
+  },
+  "api": {
+    "veo3": {
+      "provider": "vertex-ai",
+      "model": "veo-3.0-generate-preview",
+      "region": "us-central1",
+      "project_id": "${GOOGLE_CLOUD_PROJECT}",
+      "api_key_env": "GOOGLE_API_KEY"
+    }
+  },
+  "settings": {
+    "language": {
+      "narration": "id",
+      "prompts": "en",
+      "ui": "id"
+    },
+    "video": {
+      "min_scenes": 3,
+      "max_scenes": 6,
+      "default_aspect_ratio": "9:16",
+      "default_resolution": "1080p",
+      "scene_duration_range": [4, 8]
+    },
+    "safety": {
+      "require_approval_before_generate": true,
+      "max_retries": 2,
+      "timeout_seconds": 120
+    }
+  },
+  "sandbox": {
+    "allowed_directories": [
+      "./output",
+      "./examples"
+    ],
+    "readonly_directories": [
+      "./skills",
+      "./workflows"
+    ]
+  },
+  "skills": [
+    "skills/product-analyzer",
+    "skills/veo3-prompt-builder",
+    "skills/video-assembler",
+    "skills/download-packager"
+  ],
+  "workflows": [
+    "workflows/generate-affiliate-video.md"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+    "product_id": "glowup-vitamin-c-serum-20260214",
+    "product_name": "GlowUp Vitamin C Serum 20%",
+    "total_scenes": 4,
+    "total_duration_estimate": 20,
+    "aspect_ratio": "9:16",
+    "scenes": [
+        {
+            "scene_number": 1,
+            "scene_type": "hook",
+            "prompt": "Extreme close-up of a young woman's face gently touching her cheek, visible skin dullness and dark spots under dramatic side lighting. She looks into the camera with a concerned expression. Shallow depth of field, cinematic color grading with muted tones. The camera slowly dollies in closer to her face, emphasizing the skin texture. Moody, emotional atmosphere.",
+            "negative_prompt": "blurry, low-resolution, text overlay, watermark, cartoon, anime",
+            "style": "cinematic",
+            "camera": {
+                "movement": "slow dolly-in",
+                "angle": "eye-level close-up",
+                "lens": "85mm"
+            },
+            "lighting": "Dramatic side lighting with soft shadows, slightly desaturated, moody atmosphere",
+            "environment": "Minimal background, soft bokeh, neutral tones",
+            "motion": "Subject slowly touches face, slight head turn towards camera",
+            "audio": {
+                "music": "Soft, suspenseful ambient music with gentle piano notes",
+                "sound_effects": "Subtle room tone",
+                "voiceover_script": "Masih struggle sama kulit kusam dan noda hitam yang nggak hilang-hilang?"
+            },
+            "elements": [
+                "woman's face",
+                "visible skin concerns",
+                "natural skin texture"
+            ],
+            "ending": "Camera reaches extreme close-up, screen briefly dims before transitioning",
+            "duration": 4,
+            "aspect_ratio": "9:16",
+            "resolution": "1080p",
+            "keywords": [
+                "skincare",
+                "skin problems",
+                "dramatic",
+                "hook",
+                "attention grabber"
+            ]
+        },
+        {
+            "scene_number": 2,
+            "scene_type": "product_reveal",
+            "prompt": "A sleek vitamin C serum bottle elegantly floating against a clean white-to-golden gradient background. Soft studio lighting creates beautiful reflections on the glass bottle. Golden liquid droplets float around the product in slow motion. The camera slowly rotates 180 degrees around the bottle, revealing the product label. Tiny particles of golden light sparkle around the product. Premium, luxurious aesthetic.",
+            "negative_prompt": "blurry, low-resolution, text overlay, watermark, cheap looking, plastic",
+            "style": "minimal luxury",
+            "camera": {
+                "movement": "slow 180-degree orbit",
+                "angle": "eye-level, product-centered",
+                "lens": "50mm macro"
+            },
+            "lighting": "Clean studio lighting with warm golden accents, soft reflections, subtle rim light",
+            "environment": "White-to-golden gradient background, clean, minimal, premium feel",
+            "motion": "Product slowly rotates, golden droplets float in slow motion around the bottle",
+            "audio": {
+                "music": "Uplifting, bright music transition with shimmer sound effects",
+                "sound_effects": "Soft sparkle/shimmer sound as product appears",
+                "voiceover_script": "Kenalan sama GlowUp Vitamin C Serum! Dengan kandungan Vitamin C 20 persen, Hyaluronic Acid, dan Niacinamide yang udah terbukti mencerahkan kulit kusam dalam 7 hari."
+            },
+            "elements": [
+                "serum bottle",
+                "golden liquid droplets",
+                "product label",
+                "light particles"
+            ],
+            "ending": "Camera completes rotation, product settles center frame with a gentle glow",
+            "duration": 6,
+            "aspect_ratio": "9:16",
+            "resolution": "1080p",
+            "keywords": [
+                "product reveal",
+                "beauty shot",
+                "luxury",
+                "skincare product",
+                "vitamin c"
+            ]
+        },
+        {
+            "scene_number": 3,
+            "scene_type": "benefit_demo",
+            "prompt": "A happy young Indonesian woman in a bright, modern bathroom applying serum drops onto her fingertips, then gently patting it onto her glowing face. Natural morning sunlight streams through a frosted window, creating a warm and fresh atmosphere. Her skin looks radiant and healthy. She smiles naturally at her reflection. The camera is at a medium close-up, slowly tracking from her hands to her face. Clean, fresh, lifestyle aesthetic.",
+            "negative_prompt": "blurry, low-resolution, text overlay, watermark, heavy makeup, unnatural skin",
+            "style": "lifestyle, natural beauty",
+            "camera": {
+                "movement": "gentle tracking upward from hands to face",
+                "angle": "medium close-up, slightly low angle",
+                "lens": "35mm"
+            },
+            "lighting": "Natural morning sunlight through window, warm and bright, soft shadows",
+            "environment": "Modern minimalist bathroom, white tiles, plants, natural elements",
+            "motion": "Woman applies serum drops to fingers, pats onto face, smooth and natural movements",
+            "audio": {
+                "music": "Feel-good, light acoustic music with positive energy",
+                "sound_effects": "Soft water drop sound when serum is applied",
+                "voiceover_script": "Teksturnya ringan banget dan cepat menyerap. Cukup beberapa tetes setiap pagi, kulit langsung terasa lembap dan glowing. Udah BPOM dan dermatologically tested, jadi aman untuk semua jenis kulit!"
+            },
+            "elements": [
+                "woman applying serum",
+                "serum drops on fingers",
+                "glowing skin",
+                "bathroom setting"
+            ],
+            "ending": "Camera settles on her smiling face with visibly radiant skin",
+            "duration": 6,
+            "aspect_ratio": "9:16",
+            "resolution": "1080p",
+            "keywords": [
+                "benefit demo",
+                "application",
+                "glowing skin",
+                "lifestyle",
+                "skincare routine"
+            ]
+        },
+        {
+            "scene_number": 4,
+            "scene_type": "cta",
+            "prompt": "Premium flat-lay shot of the vitamin C serum bottle placed on a white marble surface surrounded by fresh orange slices, small flowers, and golden accessories. The camera slowly pulls back while warm golden light gradually brightens the entire scene. A subtle sparkle effect highlights the product. Everything is perfectly arranged, clean, and aspirational. The scene feels warm, inviting, and premium.",
+            "negative_prompt": "blurry, low-resolution, text overlay, watermark, cluttered, messy",
+            "style": "premium flat-lay, aspirational",
+            "camera": {
+                "movement": "slow pull-back / zoom out",
+                "angle": "top-down / overhead",
+                "lens": "35mm"
+            },
+            "lighting": "Warm golden light gradually brightening, soft and inviting",
+            "environment": "White marble surface, carefully styled flat-lay with natural elements",
+            "motion": "Camera slowly zooms out, light gradually brightens, subtle sparkle on product",
+            "audio": {
+                "music": "Upbeat, confident outro music building to a satisfying finish",
+                "sound_effects": "Subtle chime/notification sound for urgency",
+                "voiceover_script": "Lagi diskon 37 persen, dari 299 ribu jadi cuma 189 ribu! Udah terjual lebih dari 15 ribu pieces dengan rating 4.8. Klik link di bio sekarang sebelum kehabisan!"
+            },
+            "elements": [
+                "serum bottle",
+                "orange slices",
+                "marble surface",
+                "golden accessories",
+                "flowers"
+            ],
+            "ending": "Scene fully bright and warm, product prominently displayed center frame",
+            "duration": 4,
+            "aspect_ratio": "9:16",
+            "resolution": "1080p",
+            "keywords": [
+                "cta",
+                "call to action",
+                "flat lay",
+                "premium",
+                "buy now",
+                "discount"
+            ]
+        }
+    ],
+    "metadata": {
+        "created_at": "2026-02-14T18:50:00+07:00",
+        "narration_language": "id",
+        "prompt_language": "en",
+        "target_platform": "tiktok"
+    }
+}

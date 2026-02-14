@@ -1,0 +1,211 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Veo 3 Affiliate Video Prompt",
+    "description": "JSON Schema untuk validasi prompt video affiliate yang akan dikirim ke Google Veo 3",
+    "type": "object",
+    "required": [
+        "product_id",
+        "product_name",
+        "total_scenes",
+        "scenes",
+        "metadata"
+    ],
+    "properties": {
+        "product_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Slug ID produk"
+        },
+        "product_name": {
+            "type": "string",
+            "minLength": 1
+        },
+        "total_scenes": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 6
+        },
+        "total_duration_estimate": {
+            "type": "integer",
+            "minimum": 15,
+            "maximum": 45,
+            "description": "Total estimasi durasi dalam detik"
+        },
+        "aspect_ratio": {
+            "type": "string",
+            "enum": [
+                "9:16",
+                "16:9",
+                "1:1"
+            ]
+        },
+        "scenes": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 6,
+            "items": {
+                "$ref": "#/$defs/scene"
+            }
+        },
+        "metadata": {
+            "type": "object",
+            "required": [
+                "created_at",
+                "narration_language",
+                "prompt_language"
+            ],
+            "properties": {
+                "created_at": {
+                    "type": "string",
+                    "format": "date-time"
+                },
+                "narration_language": {
+                    "type": "string",
+                    "enum": [
+                        "id",
+                        "en"
+                    ]
+                },
+                "prompt_language": {
+                    "type": "string",
+                    "const": "en"
+                },
+                "target_platform": {
+                    "type": "string",
+                    "enum": [
+                        "tiktok",
+                        "reels",
+                        "shorts",
+                        "all"
+                    ]
+                }
+            }
+        }
+    },
+    "$defs": {
+        "scene": {
+            "type": "object",
+            "required": [
+                "scene_number",
+                "scene_type",
+                "prompt",
+                "style",
+                "camera",
+                "lighting",
+                "audio",
+                "duration"
+            ],
+            "properties": {
+                "scene_number": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 6
+                },
+                "scene_type": {
+                    "type": "string",
+                    "enum": [
+                        "hook",
+                        "product_reveal",
+                        "benefit_demo",
+                        "social_proof",
+                        "cta",
+                        "lifestyle",
+                        "transition"
+                    ]
+                },
+                "prompt": {
+                    "type": "string",
+                    "minLength": 50,
+                    "description": "Cinematic visual description in English"
+                },
+                "negative_prompt": {
+                    "type": "string"
+                },
+                "style": {
+                    "type": "string"
+                },
+                "camera": {
+                    "type": "object",
+                    "required": [
+                        "movement",
+                        "angle"
+                    ],
+                    "properties": {
+                        "movement": {
+                            "type": "string"
+                        },
+                        "angle": {
+                            "type": "string"
+                        },
+                        "lens": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "lighting": {
+                    "type": "string"
+                },
+                "environment": {
+                    "type": "string"
+                },
+                "motion": {
+                    "type": "string"
+                },
+                "audio": {
+                    "type": "object",
+                    "required": [
+                        "voiceover_script"
+                    ],
+                    "properties": {
+                        "music": {
+                            "type": "string"
+                        },
+                        "sound_effects": {
+                            "type": "string"
+                        },
+                        "voiceover_script": {
+                            "type": "string",
+                            "minLength": 10,
+                            "description": "Voiceover script in Indonesian"
+                        }
+                    }
+                },
+                "elements": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "ending": {
+                    "type": "string"
+                },
+                "duration": {
+                    "type": "integer",
+                    "minimum": 2,
+                    "maximum": 8
+                },
+                "aspect_ratio": {
+                    "type": "string",
+                    "enum": [
+                        "9:16",
+                        "16:9",
+                        "1:1"
+                    ]
+                },
+                "resolution": {
+                    "type": "string",
+                    "enum": [
+                        "720p",
+                        "1080p"
+                    ]
+                },
+                "keywords": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    }
+}

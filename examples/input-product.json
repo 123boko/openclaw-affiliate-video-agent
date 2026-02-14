@@ -1,0 +1,37 @@
+{
+    "product_name": "GlowUp Vitamin C Serum 20%",
+    "description": "Serum Vitamin C 20% dengan Hyaluronic Acid dan Niacinamide. Mencerahkan kulit kusam dalam 7 hari, mengurangi noda hitam, dan melembapkan kulit. Tekstur ringan, cepat menyerap, cocok untuk semua jenis kulit. Sudah BPOM dan dermatologically tested.",
+    "category": "skincare",
+    "price": "Rp 189.000",
+    "original_price": "Rp 299.000",
+    "discount": "37%",
+    "affiliate_link": "https://tokopedia.link/glowup-vitc",
+    "target_audience": {
+        "gender": "Wanita",
+        "age_range": "18-35 tahun",
+        "interests": [
+            "skincare",
+            "beauty",
+            "self-care"
+        ],
+        "location": "Indonesia"
+    },
+    "images": [
+        "images/glowup-serum-front.jpg",
+        "images/glowup-serum-texture.jpg"
+    ],
+    "additional_info": {
+        "rating": 4.8,
+        "total_sold": 15000,
+        "key_ingredients": [
+            "Vitamin C 20%",
+            "Hyaluronic Acid",
+            "Niacinamide"
+        ],
+        "certifications": [
+            "BPOM",
+            "Dermatologically Tested"
+        ],
+        "volume": "30ml"
+    }
+}
